@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ekosistem Platform AI Generatif 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        font-family: "Poppins", sans-serif;
+      }
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      }
+      .stat-number {
+        font-size: 3.5rem;
+        font-weight: 900;
+        line-height: 1;
+      }
+      .insight-card {
+        background: white;
+        border-left: 6px solid;
+      }
+    </style>
+  </head>
+  <body class="p-4 md:p-8">
+    <div class="max-w-7xl mx-auto">
+      <!-- Hero Header -->
+      <div class="text-center mb-10 bg-white rounded-2xl p-8 shadow-2xl">
+        <div
+          class="inline-block bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-2 rounded-full text-sm font-bold mb-4"
+        >
+          MUCHAMMAD FAKHRUR FAUZAN / 240602044
+        </div>
+        <h1
+          class="text-4xl md:text-6xl font-black text-gray-900 mb-4 leading-tight"
+        >
+          Ekosistem Platform<br />
+          <span
+            class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+          >
+            AI Generatif 2025
+          </span>
+        </h1>
+        <p class="text-xl text-gray-600 font-medium mb-6">
+          Analisis Mendalam 110+ Tools & Platform AI Terkini
+        </p>
+
+        <!-- Navigation Tabs -->
+        <div class="flex justify-center gap-3 flex-wrap">
+          <button
+            onclick="showView('overview')"
+            id="btn-overview"
+            class="px-6 py-3 rounded-xl font-bold transition-all bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-lg"
+          >
+            📊 Overview
+          </button>
+          <button
+            onclick="showView('timeline')"
+            id="btn-timeline"
+            class="px-6 py-3 rounded-xl font-bold transition-all bg-gray-100 text-gray-700 hover:bg-gray-200 shadow-md"
+          >
+            📈 Timeline Pertumbuhan
+          </button>
+          <button
+            onclick="showView('companies')"
+            id="btn-companies"
+            class="px-6 py-3 rounded-xl font-bold transition-all bg-gray-100 text-gray-700 hover:bg-gray-200 shadow-md"
+          >
+            🏢 Top Companies
+          </button>
+        </div>
+      </div>
+
+      <!-- Big Stats Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-10">
+        <div
+          class="card-hover bg-gradient-to-br from-purple-500 to-purple-700 rounded-2xl p-6 text-white shadow-xl"
+        >
+          <div class="text-5xl mb-2">🤖</div>
+          <div class="stat-number">110</div>
+          <div class="text-lg font-bold opacity-90 mt-2">Total Platform AI</div>
+          <div class="text-sm opacity-75 mt-1">Tools & Platforms</div>
+        </div>
+        <div
+          class="card-hover bg-gradient-to-br from-green-500 to-green-700 rounded-2xl p-6 text-white shadow-xl"
+        >
+          <div class="text-5xl mb-2">🔓</div>
+          <div class="stat-number">41</div>
+          <div class="text-lg font-bold opacity-90 mt-2">Open Source</div>
+          <div class="text-sm opacity-75 mt-1">37% dari total</div>
+        </div>
+        <div
+          class="card-hover bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl p-6 text-white shadow-xl"
+        >
+          <div class="text-5xl mb-2">🔌</div>
+          <div class="stat-number">105</div>
+          <div class="text-lg font-bold opacity-90 mt-2">Dengan API</div>
+          <div class="text-sm opacity-75 mt-1">95% API-ready</div>
+        </div>
+        <div
+          class="card-hover bg-gradient-to-br from-pink-500 to-pink-700 rounded-2xl p-6 text-white shadow-xl"
+        >
+          <div class="text-5xl mb-2">📁</div>
+          <div class="stat-number">8</div>
+          <div class="text-lg font-bold opacity-90 mt-2">Kategori Utama</div>
+          <div class="text-sm opacity-75 mt-1">Beragam fungsi</div>
+        </div>
+      </div>
+
+      <!-- Overview View -->
+      <div id="view-overview" class="view-content">
+        <!-- Quick Insights Banner -->
+        <div class="bg-white rounded-2xl p-6 shadow-xl mb-6">
+          <h3
+            class="text-2xl font-black text-gray-900 mb-4 flex items-center gap-2"
+          >
+            <span class="text-3xl">💡</span> Temuan Utama
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div
+              class="insight-card rounded-xl p-4 shadow-md border-l-purple-600"
+            >
+              <div class="flex items-start gap-3">
+                <div class="text-4xl">🤖</div>
+                <div>
+                  <div class="font-black text-2xl text-purple-600">29</div>
+                  <div class="font-bold text-gray-900 text-sm">
+                    Platform LLM & Chat
+                  </div>
+                  <div class="text-xs text-gray-600 mt-1">
+                    Kategori terbesar (26%)
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="insight-card rounded-xl p-4 shadow-md border-l-pink-600"
+            >
+              <div class="flex items-start gap-3">
+                <div class="text-4xl">🎨</div>
+                <div>
+                  <div class="font-black text-2xl text-pink-600">33</div>
+                  <div class="font-bold text-gray-900 text-sm">
+                    Creative AI Tools
+                  </div>
+                  <div class="text-xs text-gray-600 mt-1">
+                    Image, Video & Audio
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="insight-card rounded-xl p-4 shadow-md border-l-blue-600"
+            >
+              <div class="flex items-start gap-3">
+                <div class="text-4xl">💻</div>
+                <div>
+                  <div class="font-black text-2xl text-blue-600">19</div>
+                  <div class="font-bold text-gray-900 text-sm">
+                    Code Assistants
+                  </div>
+                  <div class="text-xs text-gray-600 mt-1">
+                    Developer tools booming
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Category Distribution -->
+          <div class="card-hover bg-white rounded-2xl p-6 shadow-xl">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="text-3xl">📊</div>
+              <div>
+                <h3 class="text-xl font-black text-gray-900">
+                  Distribusi Kategori
+                </h3>
+                <p class="text-sm text-gray-600">
+                  Platform berdasarkan fungsi utama
+                </p>
+              </div>
+            </div>
+            <canvas id="categoryChart" class="mt-4"></canvas>
+            <div class="mt-4 p-3 bg-purple-50 rounded-lg">
+              <div class="text-xs font-bold text-purple-900">
+                🏆 Dominan: LLMs & Chat (26%)
+              </div>
+            </div>
+          </div>
+
+          <!-- Modality Distribution -->
+          <div class="card-hover bg-white rounded-2xl p-6 shadow-xl">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="text-3xl">🎯</div>
+              <div>
+                <h3 class="text-xl font-black text-gray-900">
+                  Distribusi Modalitas
+                </h3>
+                <p class="text-sm text-gray-600">
+                  Jenis output yang dihasilkan
+                </p>
+              </div>
+            </div>
+            <canvas id="modalityChart" class="mt-4"></canvas>
+            <div class="mt-4 p-3 bg-blue-50 rounded-lg">
+              <div class="text-xs font-bold text-blue-900">
+                🌟 Multimodal memimpin dengan 28 platform
+              </div>
+            </div>
+          </div>
+
+          <!-- Open Source vs Proprietary -->
+          <div class="card-hover bg-white rounded-2xl p-6 shadow-xl">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="text-3xl">🔓</div>
+              <div>
+                <h3 class="text-xl font-black text-gray-900">
+                  Open Source vs Proprietary
+                </h3>
+                <p class="text-sm text-gray-600">Keterbukaan akses kode</p>
+              </div>
+            </div>
+            <canvas id="openSourceChart" class="mt-4"></canvas>
+            <div class="mt-4 p-3 bg-green-50 rounded-lg">
+              <div class="text-xs font-bold text-green-900">
+                ✅ 37% platform bersifat open source
+              </div>
+            </div>
+          </div>
+
+          <!-- API Availability -->
+          <div class="card-hover bg-white rounded-2xl p-6 shadow-xl">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="text-3xl">🔌</div>
+              <div>
+                <h3 class="text-xl font-black text-gray-900">
+                  Ketersediaan API
+                </h3>
+                <p class="text-sm text-gray-600">
+                  Integrasi developer-friendly
+                </p>
+              </div>
+            </div>
+            <canvas id="apiChart" class="mt-4"></canvas>
+            <div class="mt-4 p-3 bg-blue-50 rounded-lg">
+              <div class="text-xs font-bold text-blue-900">
+                🚀 95% platform menyediakan API
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline View -->
+      <div id="view-timeline" class="view-content hidden">
+        <div class="card-hover bg-white rounded-2xl p-8 shadow-xl">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="text-4xl">📈</div>
+            <div>
+              <h3 class="text-3xl font-black text-gray-900">
+                Timeline Peluncuran Platform AI
+              </h3>
+              <p class="text-lg text-gray-600">
+                Pertumbuhan eksponensial industri AI
+              </p>
+            </div>
+          </div>
+          <canvas id="timelineChart" class="mt-6"></canvas>
+
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div
+              class="bg-gradient-to-br from-yellow-100 to-yellow-200 rounded-xl p-5 border-2 border-yellow-300"
+            >
+              <div class="text-4xl mb-2">🚀</div>
+              <div class="font-black text-3xl text-yellow-900">2022</div>
+              <div class="font-bold text-sm text-yellow-800 mt-1">
+                Awal Ledakan AI
+              </div>
+              <div class="text-xs text-yellow-700 mt-2">
+                24 platform diluncurkan - ChatGPT era dimulai
+              </div>
+            </div>
+            <div
+              class="bg-gradient-to-br from-green-100 to-green-200 rounded-xl p-5 border-2 border-green-300"
+            >
+              <div class="text-4xl mb-2">🏆</div>
+              <div class="font-black text-3xl text-green-900">2023</div>
+              <div class="font-bold text-sm text-green-800 mt-1">
+                Peak Growth
+              </div>
+              <div class="text-xs text-green-700 mt-2">
+                42 platform! Pertumbuhan tertinggi sepanjang masa
+              </div>
+            </div>
+            <div
+              class="bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl p-5 border-2 border-blue-300"
+            >
+              <div class="text-4xl mb-2">💡</div>
+              <div class="font-black text-3xl text-blue-900">2025</div>
+              <div class="font-bold text-sm text-blue-800 mt-1">
+                Konsolidasi
+              </div>
+              <div class="text-xs text-blue-700 mt-2">
+                8 platform baru (hingga November) - fokus kualitas
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Companies View -->
+      <div id="view-companies" class="view-content hidden">
+        <div class="card-hover bg-white rounded-2xl p-8 shadow-xl">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="text-4xl">🏢</div>
+            <div>
+              <h3 class="text-3xl font-black text-gray-900">Top Companies</h3>
+              <p class="text-lg text-gray-600">
+                Pemain utama ekosistem AI generatif
+              </p>
+            </div>
+          </div>
+          <canvas id="companiesChart" class="mt-6"></canvas>
+
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div
+              class="bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl p-6 border-2 border-purple-300 shadow-lg"
+            >
+              <div class="flex items-center gap-3 mb-3">
+                <div class="text-5xl">🏆</div>
+                <div>
+                  <div class="font-black text-2xl text-purple-900">OpenAI</div>
+                  <div class="text-sm text-purple-700 font-bold">
+                    Market Leader
+                  </div>
+                </div>
+              </div>
+              <div class="bg-white/80 rounded-lg p-4 mt-3">
+                <div class="font-black text-4xl text-purple-600 mb-2">9</div>
+                <div class="text-sm font-bold text-gray-700">
+                  Platform Unggulan:
+                </div>
+                <div class="text-xs text-gray-600 mt-2 space-y-1">
+                  <div>• ChatGPT - LLM terpopuler</div>
+                  <div>• DALL·E 3 - Image generation</div>
+                  <div>• Sora - Video AI terbaru</div>
+                  <div>• Whisper - Speech recognition</div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gradient-to-br from-blue-100 to-blue-200 rounded-2xl p-6 border-2 border-blue-300 shadow-lg"
+            >
+              <div class="flex items-center gap-3 mb-3">
+                <div class="text-5xl">🔓</div>
+                <div>
+                  <div class="font-black text-2xl text-blue-900">Meta</div>
+                  <div class="text-sm text-blue-700 font-bold">
+                    Open Source Champion
+                  </div>
+                </div>
+              </div>
+              <div class="bg-white/80 rounded-lg p-4 mt-3">
+                <div class="font-black text-4xl text-blue-600 mb-2">6</div>
+                <div class="text-sm font-bold text-gray-700">
+                  Platform Unggulan:
+                </div>
+                <div class="text-xs text-gray-600 mt-2 space-y-1">
+                  <div>• Llama 3.1 - Open LLM terbaik</div>
+                  <div>• Code Llama - Coding assistant</div>
+                  <div>• Llama Guard - Safety tools</div>
+                  <div>• Meta AI - Chat assistant</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Insights -->
+      <div class="mt-8 bg-white rounded-2xl p-8 shadow-xl">
+        <h3
+          class="text-3xl font-black text-gray-900 mb-6 flex items-center gap-3"
+        >
+          <span class="text-4xl">🎯</span> Kesimpulan Analisis
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-5 border-2 border-purple-200"
+          >
+            <div class="text-4xl mb-3">🎯</div>
+            <div class="font-black text-lg text-purple-900 mb-2">
+              Fokus Industri
+            </div>
+            <div class="text-sm text-gray-700">
+              LLM & Chat mendominasi dengan 26% market share
+            </div>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-50 to-pink-100 rounded-xl p-5 border-2 border-pink-200"
+          >
+            <div class="text-4xl mb-3">🎨</div>
+            <div class="font-black text-lg text-pink-900 mb-2">
+              Creative Boom
+            </div>
+            <div class="text-sm text-gray-700">
+              33 tools creative AI - image, video, audio generation
+            </div>
+          </div>
+          <div
+            class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-5 border-2 border-blue-200"
+          >
+            <div class="text-4xl mb-3">💻</div>
+            <div class="font-black text-lg text-blue-900 mb-2">
+              Developer Tools
+            </div>
+            <div class="text-sm text-gray-700">
+              19 code assistants membantu produktivitas developer
+            </div>
+          </div>
+          <div
+            class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-5 border-2 border-green-200"
+          >
+            <div class="text-4xl mb-3">🔓</div>
+            <div class="font-black text-lg text-green-900 mb-2">
+              Open Source
+            </div>
+            <div class="text-sm text-gray-700">
+              37% platform open source - demokratisasi AI
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div
+        class="mt-8 text-center bg-white/90 backdrop-blur rounded-2xl p-6 shadow-lg"
+      >
+        <div class="font-black text-gray-900 text-lg mb-2">📊 Sumber Data</div>
+        <p class="text-gray-600 font-medium">
+          Analisis 110 Platform AI Generatif
+        </p>
+        <p class="text-sm text-gray-500 mt-2">Update Terakhir: November 2025</p>
+      </div>
+    </div>
+
+    <script>
+      let charts = {};
+
+      function showView(view) {
+        document
+          .querySelectorAll(".view-content")
+          .forEach((v) => v.classList.add("hidden"));
+        document.getElementById("view-" + view).classList.remove("hidden");
+
+        document.querySelectorAll('button[id^="btn-"]').forEach((btn) => {
+          btn.className =
+            "px-6 py-3 rounded-xl font-bold transition-all bg-gray-100 text-gray-700 hover:bg-gray-200 shadow-md";
+        });
+        document.getElementById("btn-" + view).className =
+          "px-6 py-3 rounded-xl font-bold transition-all bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-lg";
+      }
+
+      function initCharts() {
+        const chartConfig = {
+          responsive: true,
+          maintainAspectRatio: true,
+          plugins: {
+            legend: {
+              position: "bottom",
+              labels: {
+                color: "#1f2937",
+                font: { size: 13, weight: "bold", family: "Poppins" },
+                padding: 15,
+              },
+            },
+            tooltip: {
+              backgroundColor: "#1f2937",
+              titleFont: { size: 14, weight: "bold", family: "Poppins" },
+              bodyFont: { size: 13, family: "Poppins" },
+              padding: 12,
+              cornerRadius: 8,
+            },
+          },
+        };
+
+        charts.category = new Chart(document.getElementById("categoryChart"), {
+          type: "doughnut",
+          data: {
+            labels: [
+              "LLMs & Chat",
+              "Image Gen",
+              "Video Gen",
+              "Audio/TTS",
+              "Infra",
+              "Productivity",
+              "Safety",
+              "Other",
+            ],
+            datasets: [
+              {
+                data: [29, 13, 10, 10, 15, 10, 5, 18],
+                backgroundColor: [
+                  "#8B5CF6",
+                  "#EC4899",
+                  "#F59E0B",
+                  "#10B981",
+                  "#3B82F6",
+                  "#EF4444",
+                  "#6366F1",
+                  "#9333EA",
+                ],
+                borderWidth: 3,
+                borderColor: "#fff",
+              },
+            ],
+          },
+          options: chartConfig,
+        });
+
+        charts.modality = new Chart(document.getElementById("modalityChart"), {
+          type: "bar",
+          data: {
+            labels: [
+              "Multi-modal",
+              "Code",
+              "Image",
+              "Video",
+              "Audio",
+              "Infra",
+              "Other",
+            ],
+            datasets: [
+              {
+                label: "Jumlah Platform",
+                data: [28, 19, 13, 10, 13, 15, 12],
+                backgroundColor: [
+                  "#8B5CF6",
+                  "#3B82F6",
+                  "#EC4899",
+                  "#F59E0B",
+                  "#10B981",
+                  "#6366F1",
+                  "#EF4444",
+                ],
+                borderRadius: 8,
+                borderWidth: 0,
+              },
+            ],
+          },
+          options: {
+            ...chartConfig,
+            scales: {
+              y: {
+                beginAtZero: true,
+                ticks: {
+                  color: "#1f2937",
+                  font: { size: 12, weight: "bold", family: "Poppins" },
+                },
+                grid: { color: "rgba(0,0,0,0.05)" },
+              },
+              x: {
+                ticks: {
+                  color: "#1f2937",
+                  font: { size: 11, weight: "bold", family: "Poppins" },
+                },
+                grid: { display: false },
+              },
+            },
+            plugins: { legend: { display: false } },
+          },
+        });
+
+        charts.openSource = new Chart(
+          document.getElementById("openSourceChart"),
+          {
+            type: "pie",
+            data: {
+              labels: ["Open Source (37%)", "Proprietary (63%)"],
+              datasets: [
+                {
+                  data: [41, 69],
+                  backgroundColor: ["#10B981", "#6366F1"],
+                  borderWidth: 3,
+                  borderColor: "#fff",
+                },
+              ],
+            },
+            options: chartConfig,
+          }
+        );
+
+        charts.api = new Chart(document.getElementById("apiChart"), {
+          type: "doughnut",
+          data: {
+            labels: ["API Available (95%)", "No API (5%)"],
+            datasets: [
+              {
+                data: [105, 5],
+                backgroundColor: ["#10B981", "#EF4444"],
+                borderWidth: 3,
+                borderColor: "#fff",
+              },
+            ],
+          },
+          options: chartConfig,
+        });
+
+        charts.timeline = new Chart(document.getElementById("timelineChart"), {
+          type: "line",
+          data: {
+            labels: ["2017-2019", "2020-2021", "2022", "2023", "2024", "2025"],
+            datasets: [
+              {
+                label: "Platform Diluncurkan",
+                data: [8, 10, 24, 42, 18, 8],
+                borderColor: "#8B5CF6",
+                backgroundColor: "rgba(139, 92, 246, 0.2)",
+                borderWidth: 4,
+                tension: 0.4,
+                fill: true,
+                pointRadius: 6,
+                pointHoverRadius: 8,
+                pointBackgroundColor: "#8B5CF6",
+                pointBorderColor: "#fff",
+                pointBorderWidth: 3,
+              },
+            ],
+          },
+          options: {
+            ...chartConfig,
+            scales: {
+              y: {
+                beginAtZero: true,
+                ticks: {
+                  color: "#1f2937",
+                  font: { size: 13, weight: "bold", family: "Poppins" },
+                },
+                grid: { color: "rgba(0,0,0,0.05)" },
+              },
+              x: {
+                ticks: {
+                  color: "#1f2937",
+                  font: { size: 13, weight: "bold", family: "Poppins" },
+                },
+                grid: { color: "rgba(0,0,0,0.05)" },
+              },
+            },
+          },
+        });
+
+        charts.companies = new Chart(
+          document.getElementById("companiesChart"),
+          {
+            type: "bar",
+            data: {
+              labels: [
+                "OpenAI",
+                "Meta",
+                "Mistral AI",
+                "Google",
+                "Hugging Face",
+                "Adobe",
+                "Anthropic",
+              ],
+              datasets: [
+                {
+                  label: "Jumlah Platform",
+                  data: [9, 6, 5, 5, 4, 3, 3],
+                  backgroundColor: [
+                    "#8B5CF6",
+                    "#3B82F6",
+                    "#EC4899",
+                    "#F59E0B",
+                    "#10B981",
+                    "#EF4444",
+                    "#6366F1",
+                  ],
+                  borderRadius: 8,
+                },
+              ],
+            },
+            options: {
+              ...chartConfig,
+              indexAxis: "y",
+              scales: {
+                x: {
+                  beginAtZero: true,
+                  ticks: {
+                    color: "#1f2937",
+                    font: { size: 13, weight: "bold", family: "Poppins" },
+                  },
+                  grid: { color: "rgba(0,0,0,0.05)" },
+                },
+                y: {
+                  ticks: {
+                    color: "#1f2937",
+                    font: { size: 13, weight: "bold", family: "Poppins" },
+                  },
+                  grid: { display: false },
+                },
+              },
+              plugins: { legend: { display: false } },
+            },
+          }
+        );
+      }
+
+      window.addEventListener("load", initCharts);
+    </script>
+  </body>
+</html>
